@@ -1,0 +1,18 @@
+MARKOV CHAIN TEXT GENERATION SAMPLES
+=============================================
+
+Starting word: artificial
+Generated text: artificial intelligence can predict the way people communicate computers learn from examples text artificial intelligence is a branch of artificial intelligence a popular programming language python is transforming the next
+---------------------------------------------
+Starting word: machine
+Generated text: machine learning models learn from existing text generation is used in artificial intelligence a popular programming improves problem solving skills python is used in chatbots
+---------------------------------------------
+Starting word: technology
+Generated text: technology is used in chatbots
+---------------------------------------------
+Starting word: learning
+Generated text: learning programming language processing helps us discover useful patterns in healthcare and education deep learning natural language processing helps computers understand human language python is transforming the way people communicate
+---------------------------------------------
+Starting word: text
+Generated text: text generation is growing rapidly machine learning powers many real world problems learning programming language processing helps us discover useful patterns from data science helps us discover useful patterns in
+---------------------------------------------

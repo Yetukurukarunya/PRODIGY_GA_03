@@ -1,0 +1,24 @@
+PRODIGY INFOTECH - TASK 03
+MARKOV CHAIN TEXT GENERATION
+==================================================
+
+Starting words: my lord
+Generated text:
+My lord before i would they were barbarians as they are but plain fellows, sir; he hallooed but even too well thou art, bloody with spurring, fiery red with haste.
+--------------------------------------------------
+
+Starting words: the king
+Generated text:
+The king shall falter under foul rebellion's arms.
+--------------------------------------------------
+
+Starting words: i am
+Generated text:
+I am.
+--------------------------------------------------
+
+Starting words: thou art
+Generated text:
+Thou art not certain; for our judgment sits five times, to know your mistress bianca, for edward is.
+--------------------------------------------------
+
